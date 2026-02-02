@@ -1,0 +1,9 @@
+node_modules
+.env
+novas_vagas.txt
+vagas.json
+package-lock.json
+npm-debug.log*
+.DS_Store
+.wwebjs_auth/
+.wwebjs_cache/

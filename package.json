@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "start": "node job-linkedin.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^24.4.0"
+  }
+}
